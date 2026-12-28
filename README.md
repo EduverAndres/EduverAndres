@@ -14,7 +14,7 @@ Based in Barranquilla, Colombia — open to on-site and remote work.
 
 ### Experience
 
-**TIMIA** · Software Engineer · Spain · Mar–May 2026 *(3-month project contract)*
+**TIMIA** · Software Engineer · Spain · Feb–Jun 2026 *(project contract)*
 Built ETL/ELT pipelines on Snowflake with Python and PySpark, consolidating
 heterogeneous sources into a single analytical model. Orchestrated the loads on AWS
 with Glue, Lambda and S3, and defined data quality checks that halt publication when
@@ -28,7 +28,7 @@ the slowest SQL queries and reshaped the data model, cutting response time on
 business-critical reports. Provisioned data infrastructure with Terraform and IAM,
 and automated recurring loads that were previously run by hand.
 
-**GECELCA S.A.S** · Information Analyst & Software Developer · Barranquilla, Colombia · Jul 2022–Dec 2024
+**GECELCA S.A.S** · Information Analyst & Software Developer · Barranquilla, Colombia · Jun 2023–Dec 2024
 Built ETL processes with Python and SQL, working with Azure Data Factory, Data Lake
 and Databricks for analytical loads. Developed internal applications with FastAPI and
 Vue.js on Oracle and SQL Server, used by the company's operational teams. Supported
@@ -82,7 +82,7 @@ Radicado en Barranquilla, Colombia — disponible presencial y en remoto.
 
 ### Experiencia
 
-**TIMIA** · Software Engineer · España · mar–may 2026 *(contrato por proyecto, 3 meses)*
+**TIMIA** · Software Engineer · España · feb–jun 2026 *(contrato por proyecto)*
 Construí pipelines ETL/ELT en Snowflake con Python y PySpark para consolidar fuentes
 heterogéneas en un único modelo analítico. Orquesté las cargas en AWS con Glue, Lambda
 y S3, y definí validaciones de calidad que detienen la publicación cuando una carga
@@ -96,7 +96,7 @@ consultas SQL más lentas y ajusté el modelo de datos, acortando el tiempo de r
 de los reportes críticos. Provisioné infraestructura de datos con Terraform e IAM, y
 automaticé cargas recurrentes que antes se ejecutaban a mano.
 
-**GECELCA S.A.S** · Analista de Información y Desarrollador de Software · Barranquilla, Colombia · jul 2022–dic 2024
+**GECELCA S.A.S** · Analista de Información y Desarrollador de Software · Barranquilla, Colombia · jun 2023–dic 2024
 Construí procesos ETL con Python y SQL, trabajando con Azure Data Factory, Data Lake y
 Databricks para las cargas analíticas. Desarrollé aplicaciones internas con FastAPI y
 Vue.js sobre Oracle y SQL Server, usadas por las áreas operativas de la compañía.
